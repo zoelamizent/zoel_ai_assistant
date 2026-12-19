@@ -1,0 +1,11 @@
+{
+ "api_key": "",
+ "model": "claude-haiku-5-5",
+ "limit": 10,
+ "site_name": "AmIzent AI",
+ "content_folder": "C:\\Users\\KRISHIKA\\Desktop\\Amizent\\Claude\\Zoel-Desktop-App\\Zoel-Desktop-App\\my-content",
+ "profile": {
+  "name": "Amizent Support",
+  "email": "helloamizent@gmail.com"
+ }
+}

@@ -1,0 +1,4 @@
+# One web page per line. Zoel reads these pages once a day and whenever this file changes.
+# Lines starting with # are ignored. Only list pages you own or have permission to use.
+# https://www.example.com/about
+# https://www.example.com/faq
